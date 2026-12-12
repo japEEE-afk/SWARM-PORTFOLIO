@@ -1,0 +1,52 @@
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 120px 7% 100px;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 12vw, 85px);
+        letter-spacing: -3px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .hero-footer {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .content-section {
+        padding: 110px 7%;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        justify-content: center;
+    }
+
+    .hero-photo {
+        width: 200px;
+    }
+}

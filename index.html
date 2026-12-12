@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+
+    <title>Japhy Primne | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/swarm.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <canvas id="swarm-canvas"></canvas>
+
+    <header class="navbar">
+        <a href="#" class="logo">SWARM<span>.DEV</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+    </header>
+
+    <main>
+
+        <!-- ========== HOME ========== -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    COMPUTER ENGINEERING STUDENT
+                </p>
+
+                <h1>
+                    JAPHY<br>
+                    <span>PRIMNE.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Building digital experiences through code,
+                    creativity, and technology.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">Explore My Work ↗</a>
+                    <a href="#about" class="btn-secondary">Discover More</a>
+                </div>
+
+            </div>
+
+            <div class="hero-photo">
+                <img src="assets/image/image.png" alt="Portrait of Japhy Primne">
+            </div>
+
+            <div class="hero-footer">
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="content-section">
+            <p class="section-label">01 / ABOUT</p>
+            <h2>More than just <span>code.</span></h2>
+
+            <div class="about-grid">
+                <div class="about-text sr-build">
+                    <p>
+                        I'm Japhy, a computer engineering student who likes building things
+                        that live on both sides of the screen: circuits you can hold and
+                        software you can click.
+                    </p>
+                    <p>
+                        I've built a livestock tracker that sends sensor data from ESP32
+                        collars to a web dashboard, a student counter from logic chips,
+                        and Python apps that use computer vision and voice to let people
+                        control computers in new ways.
+                    </p>
+                    <p>
+                        My journey in technology starts with curiosity, experimentation,
+                        and building practical solutions.
+                    </p>
+                </div>
+
+                <div class="skill-groups">
+                    <div class="skill-group sr-build">
+                        <h3>Hardware</h3>
+                        <div class="tags">
+                            <span>ESP32</span><span>Raspberry Pi</span><span>LoRa</span>
+                            <span>NE555 / CD4026</span><span>Sensors</span>
+                        </div>
+                    </div>
+                    <div class="skill-group sr-build">
+                        <h3>Software</h3>
+                        <div class="tags">
+                            <span>Python</span><span>Flask</span><span>SQLite</span>
+                            <span>MediaPipe</span><span>Computer Vision</span>
+                        </div>
+                    </div>
+                    <div class="skill-group sr-build">
+                        <h3>Web</h3>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            <span>Leaflet</span><span>Canvas animation</span>
+                        </div>
+                    </div>
+                    <div class="skill-group sr-build">
+                        <h3>Design</h3>
+                        <div class="tags">
+                            <span>Canva</span><span>UI design</span><span>Learning materials</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION ========== -->
+        <section id="education" class="content-section">
+            <p class="section-label">02 / EDUCATION</p>
+            <h2>Where I <span>learned.</span></h2>
+
+            <div class="timeline">
+                <div class="timeline-item sr-build" style="--logo: url('../assets/logos/psau.png')">
+                    <span class="timeline-year">2024 — Present</span>
+                    <h3>Bachelor of Science in Computer Engineering</h3>
+                    <p class="timeline-school">Pampanga State Agricultural University</p>
+                     <p>Magna unta Cum pyansa ra man</p>
+                </div>
+
+                <div class="timeline-item sr-build" style="--logo: url('../assets/logos/notre-dame-upi.png')">
+                    <span class="timeline-year">2016 — 2018</span>
+                    <h3>Senior High School</h3>
+                    <p class="timeline-school">Notre Dame of Upi Inc.</p>
+                    <p>With High Honors</p>
+                </div>
+
+                <div class="timeline-item sr-build" style="--logo: url('../assets/logos/kabacan-wesleyan.png')">
+                    <span class="timeline-year">2012 — 2016</span>
+                    <h3>Junior High School</h3>
+                    <p class="timeline-school">Kabacan Wesleyan Academy Inc.</p>
+                    <p>With Honors</p>
+                </div>
+
+                <div class="timeline-item sr-build" style="--logo: url('../assets/logos/pedro-dolores.png')">
+                    <span class="timeline-year">2006 — 2012</span>
+                    <h3>Elementary</h3>
+                    <p class="timeline-school">Pedro C. Dolores Elementary School</p>
+                    <p>With Honors</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects" class="content-section">
+            <p class="section-label">03 / SELECTED WORKS</p>
+            <h2>Things I've <span>built.</span></h2>
+
+            <div id="project-container">
+
+                <article class="project-card featured">
+                    <span class="project-num">01</span>
+                    <h3>Herd Watch</h3>
+                    <p>
+                        A goat tracking system. ESP32 collars measure GPS location,
+                        temperature and heart rate and send them through a LoRa gateway
+                        to a Flask dashboard with a live map of the herd.
+                    </p>
+                    <div class="tags">
+                        <span>ESP32</span><span>LoRa</span><span>Flask</span>
+                        <span>SQLite</span><span>Leaflet</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-num">02</span>
+                    <h3>Student Counter</h3>
+                    <p>
+                        A counter built from logic chips on a breadboard. A light sensor
+                        detects each student who passes, the total shows on three
+                        7-segment displays, and a buzzer signals each count.
+                    </p>
+                    <div class="tags"><span>CD4026</span><span>NE555</span><span>Electronics</span></div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-num">03</span>
+                    <h3>Meme Detector</h3>
+                    <p>
+                        A computer vision app powered by MediaPipe Face Landmarker that
+                        detects facial landmarks in meme images, analyzes facial features,
+                        and identifies expression patterns using AI-based image processing.
+                    </p>
+                    <div class="tags"><span>Python</span><span>MediaPipe</span><span>Computer Vision</span></div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-num">04</span>
+                    <h3>JARVIS – AI Assistant</h3>
+                    <p>
+                        A Python voice assistant that uses speech recognition and
+                        text-to-speech to understand voice commands, answer out loud,
+                        and automate basic desktop tasks. Inspired by JARVIS from Iron Man.
+                    </p>
+                    <div class="tags"><span>Python</span><span>Speech Recognition</span><span>Text-to-Speech</span><span>Automation</span></div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-num">05</span>
+                    <h3>Celestial Interface</h3>
+                    <p>
+                        A gesture-based 3D visualization and simulation system. Hand
+                        gesture recognition and computer vision give touch-free control
+                        of virtual objects and environments in real time.
+                    </p>
+                    <div class="tags"><span>Python</span><span>Hand Tracking</span><span>Computer Vision</span><span>3D Simulation</span></div>
+                </article>
+
+            </div>
+
+            <a href="https://github.com/japEEE-afk" target="_blank" class="github-link">
+                See all my work on GitHub ↗
+            </a>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="content-section">
+            <p class="section-label">04 / CONTACT</p>
+            <h2>Let's build something <span>great.</span></h2>
+            <p>
+                Have a project, a question, or just want to say hi?
+                My inbox is always open.
+            </p>
+
+            <div class="contact-links sr-build">
+                <a href="mailto:primnejaphy@gmail.com" class="contact-email">primnejaphy@gmail.com</a>
+                <div class="contact-socials">
+                    <a href="https://github.com/japEEE-afk" target="_blank">GitHub ↗</a>
+                    <a href="https://www.facebook.com/japhy.lomo.primne.ii" target="_blank">Facebook ↗</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2026 Japhy Primne</span>
+        <span>Built with code &amp; a swarm of cursors</span>
+    </footer>
+
+    <!-- Swarm -->
+    <script src="js/swarm-engine.js"></script>
+    <script src="js/swarm-init.js"></script>
+    <script src="js/swarm-rebuild.js"></script>
+
+</body>
+</html>

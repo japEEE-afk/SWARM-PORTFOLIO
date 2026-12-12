@@ -1,0 +1,26 @@
+#swarm-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0.45; /* keeps your headings readable over the particles */
+}
+
+.navbar {
+    z-index: 100;
+}
+
+.hero,
+.content-section {
+    position: relative;
+    z-index: 3;
+    isolation: auto;
+}
+
+.hero-content,
+.hero-footer {
+    position: relative;
+    z-index: 4;
+}
